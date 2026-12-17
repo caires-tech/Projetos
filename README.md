@@ -45,6 +45,16 @@ DOM e lógica de programação.
 
 ------------------------------------------------------------------------
 
+### 🤖 Planej.ai — Planejamento Financeiro Inteligente
+
+Aplicação web de planejamento financeiro pessoal que calcula a viabilidade de metas financeiras, gera diagnóstico personalizado com Inteligência Artificial (**Google Gemini**), oferece chat contextual e salva o histórico localmente no navegador (modelo BYOK).
+
+**Tecnologias:** HTML5, CSS3, JavaScript (Vanilla JS), Google Gemini API\
+**Demo:** [Planej.ai no GitHub Pages](https://caires-tech.github.io/Planej.AI-JS-puro/)\
+**Repositório:** [caires-tech/Planej.AI-JS-puro](https://github.com/caires-tech/Planej.AI-JS-puro)
+
+------------------------------------------------------------------------
+
 ## 📄 Estrutura do Repositório
 
     /Projetos
