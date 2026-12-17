@@ -142,3 +142,28 @@ html, body {
     position: fixed;
     width: 100%;
 }
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+.buttons-grid .btn {
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* No celular, volta para 1 coluna */
+@media (max-width: 600px) {
+    .buttons-grid {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+}
