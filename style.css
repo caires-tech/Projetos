@@ -114,7 +114,7 @@ h1 {
     /* Tamanho interno do botão */
     width: 280px;
     /* Largura fixa */
-    background: #333;
+    background: #444;
     /* Cor do botão */
     color: #fff;
     /* Texto branco */
@@ -129,7 +129,7 @@ h1 {
 }
 
 .btn:hover {
-    background: #444;
+    background: #555;
     /* Clareia levemente ao passar o mouse */
     transform: scale(1.03);
     /* Cresce um pouco → sensação de botão moderno */
